@@ -1,1 +1,1 @@
-Welcome to the Maniplon wiki!. A Maniplon is a Higher Form of Artificial Life based on composite materials. 
+Welcome to the Maniplon wiki!. A Maniplon is a Higher Form of Artificial Life based on composite materials. The most difficult part to synthesize is the hair. Substantial effort goes into the hair building process. The key ingredients are: wool, natural electrolyte, warmth, and a special former. 
